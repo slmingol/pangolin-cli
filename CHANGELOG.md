@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.3](https://github.com/slmingol/pangolin-cli/compare/v1.1.2...v1.1.3) (2026-12-26)
+
+
+### Bug Fixes
+
+* **deps:** update dependency inquirer to v16 ([#61](https://github.com/slmingol/pangolin-cli/issues/61)) ([1ac4b60](https://github.com/slmingol/pangolin-cli/commit/1ac4b606d0be54d59e291139c1db55a9be4ab77d))
+
 ## [1.1.2](https://github.com/slmingol/pangolin-cli/compare/v1.1.1...v1.1.2) (2026-10-30)
 
 
